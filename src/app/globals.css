@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Acento "oro": la identidad visual de una casa de empeños */
+  --color-oro-50: #fdf8ec;
+  --color-oro-100: #f9edc9;
+  --color-oro-200: #f2d98e;
+  --color-oro-300: #eac155;
+  --color-oro-400: #e3aa2f;
+  --color-oro-500: #c98b1b;
+  --color-oro-600: #a86a14;
+  --color-oro-700: #874e15;
+  --color-oro-800: #6f3f18;
+  --color-oro-900: #5e3518;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-stone-50 text-stone-900 antialiased;
+}
+
+/* Números alineados en tablas de montos */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  body {
+    @apply bg-white;
+  }
+}
